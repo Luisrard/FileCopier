@@ -72,7 +72,7 @@ def copy_matching_files_suffix_first(
     source_folder: str, 
     destination_folder: str, 
     extension: str = ".jpg"
-) -> dict:
+) -> Dict[str, int]:
     stats = {
         "found": 0,  
         "copied": 0,
